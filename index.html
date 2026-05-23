@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Time Blaster: History Edition</title>
+    <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnCX7gpXD54nqfDwp_bbpCwj9ExYwau-Et1A&s">"
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
     
@@ -164,6 +165,122 @@
             z-index: -1;
             pointer-events: none;
         }
+
+
+        /* ===== Compact no-scroll layout added ===== */
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            overflow: hidden !important;
+            height: 100dvh !important;
+            max-height: 100dvh !important;
+        }
+
+        .screen {
+            overflow: hidden !important;
+            height: 100dvh !important;
+            max-height: 100dvh !important;
+            touch-action: none !important;
+        }
+
+        .screen-content {
+            min-height: 100dvh !important;
+            height: 100dvh !important;
+            justify-content: center !important;
+            padding: 12px !important;
+            gap: 8px !important;
+            transform-origin: center center;
+        }
+
+        #screen-start h1,
+        #screen-end h1 {
+            font-size: clamp(1.75rem, 6vw, 4.4rem) !important;
+            line-height: 0.95 !important;
+            margin-bottom: 2px !important;
+        }
+
+        #screen-start h2,
+        #screen-end h2 {
+            font-size: clamp(0.85rem, 2.8vw, 1.7rem) !important;
+            margin-bottom: 10px !important;
+        }
+
+        #screen-start .bg-red-950\/90,
+        #screen-end .bg-red-950\/90 {
+            padding: 14px !important;
+            margin-bottom: 12px !important;
+            max-width: 520px !important;
+            width: min(92vw, 520px) !important;
+        }
+
+        #screen-start h3 {
+            font-size: clamp(1rem, 3vw, 1.35rem) !important;
+            margin-bottom: 8px !important;
+            padding-bottom: 6px !important;
+        }
+
+        #screen-start ul {
+            gap: 7px !important;
+            font-size: clamp(0.72rem, 2vw, 1rem) !important;
+            line-height: 1.25 !important;
+        }
+
+        #screen-start li span {
+            font-size: 1.25rem !important;
+            margin-right: 8px !important;
+        }
+
+        .btn {
+            padding: 10px 26px !important;
+            font-size: clamp(0.9rem, 2.5vw, 1.2rem) !important;
+            border-radius: 999px !important;
+        }
+
+        .hud-top {
+            padding: 6px !important;
+        }
+
+        .hud-panel {
+            padding: 7px 12px !important;
+        }
+
+        .physics-data {
+            top: 116px !important;
+            font-size: 0.68rem !important;
+            padding: 4px 10px !important;
+        }
+
+        @media (max-height: 650px) {
+            .screen-content {
+                transform: scale(0.88);
+            }
+        }
+
+        @media (max-height: 560px) {
+            .screen-content {
+                transform: scale(0.78);
+            }
+            #screen-start .bg-red-950\/90 {
+                margin-bottom: 8px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .screen-content {
+                padding: 8px !important;
+            }
+            #screen-start .bg-red-950\/90,
+            #screen-end .bg-red-950\/90 {
+                width: 94vw !important;
+                padding: 12px !important;
+            }
+            #screen-start ul {
+                font-size: 0.72rem !important;
+            }
+        }
+
     </style>
 </head>
 <body>
